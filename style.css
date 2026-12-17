@@ -1,24 +1,39 @@
 body {
-    font-family : Arial, Helvetica, sans-serif;
-    background-color: #76B900;
-    text-align: center;
-    padding : 50px;
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: #0d1117; /* Dark mode base */
+    color: #c9d1d9;
+    line-height: 1.6;
+    max-width: 800px; /* Keeps line lengths readable instead of stretching across the monitor */
+    margin: 0 auto; /* Centers the container horizontally */
+    padding: 40px 20px;
 }
 
-h1 {
-    color : #FFFFFF;
+h1, h2 {
+    color: #ffffff;
+}
+
+a {
+    color: #58a6ff;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+a:hover {
+    text-decoration: underline;
 }
 
 button {
-    padding : 10px 20px;
-    font-size: 16px;
-    background-color: #6A3F93;
-    color : white;
-    border : none;
-    cursor : pointer;
-    border-radius : 5px;
+    padding: 8px 16px;
+    font-size: 14px;
+    background-color: #21262d;
+    color: #c9d1d9;
+    border: 1px solid #30363d;
+    cursor: pointer;
+    border-radius: 6px;
 }
 
-button-hover {
-    background-color :#232353;
+/* Fixed the colon syntax here */
+button:hover {
+    background-color: #30363d;
+    border-color: #8b949e;
 }
